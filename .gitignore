@@ -1,0 +1,8 @@
+# Archivos compilados
+__pycache__/
+*.pyc
+typeIntro.py
+
+# environment files
+.venv
+.env
